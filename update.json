@@ -1,11 +1,11 @@
 {
-    "version": "2.4.0",
-    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.4.0.zip",
-    "sha256": "0d68ceeda9524b6fdc7892dc28d3bb211ac76b52dae56e452b60f05418fd9e12",
+    "version": "2.4.1",
+    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.4.1.zip",
+    "sha256": "5bf6aa2efdead9b56a2d3a4cf4ff66df3c0e01eb578e34f116f52302a2e81562",
     "requires": "5.8",
     "tested": "7.1",
     "requires_php": "7.4",
-    "released": "2026-11-19",
+    "released": "2026-12-08",
     "homepage": "https://detroitinternetmarketing.com/",
-    "changelog": "<h4>2.4.0</h4><ul><li>Staff terms of use: before a login can send, the person reads the client&#039;s terms and ticks &quot;I agree&quot;. The plugin records who agreed, when, from which IP address and the exact wording; editing the wording asks everyone again. Enforced on the server, not just the screen.</li><li>Settings &gt; Limits shows every sending login and whether they have agreed.</li><li>Uninstall removes the agreement records.</li></ul>"
+    "changelog": "<h4>2.4.1</h4><ul><li>Staff sign-in page: &quot;Forgot your password?&quot; link (WordPress emails a reset link to the address on the login).</li><li>Staff terms: &quot;Ask again&quot; button per login in Settings &gt; Limits, e.g. after testing with a staff login. The earlier agreement is kept in that login&#039;s history.</li></ul>"
 }
