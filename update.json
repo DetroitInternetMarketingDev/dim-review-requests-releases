@@ -1,11 +1,11 @@
 {
-    "version": "2.5.0",
-    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.0.zip",
-    "sha256": "ff721fc66a433fa5cdd1aaba152bf1442331590098f11a4192718b958efc1479",
+    "version": "2.5.1",
+    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.1.zip",
+    "sha256": "a5cd3fe508d9da7bc5eac72fe6e69a4c649f4265528d79a36a34ba1136fe8127",
     "requires": "5.8",
     "tested": "7.1",
     "requires_php": "7.4",
-    "released": "2026-12-08",
+    "released": "2026-12-09",
     "homepage": "https://detroitinternetmarketing.com/",
-    "changelog": "<h4>2.5.0</h4><ul><li>Email: two-button layout. When a location has a feedback/contact page, a quiet grey second button (e.g. &quot;Share private feedback&quot;) now sits right under the review button. The old placement in the grey contact box is still available (Settings &gt; Email &gt; Feedback button position).</li></ul>"
+    "changelog": "<h4>2.5.1</h4><ul><li>New setting (Settings &gt; Limits): let staff logins use &quot;Send even if they were asked recently&quot;, e.g. while testing. Off by default; admins always have it. Opt-outs are still enforced.</li></ul>"
 }
