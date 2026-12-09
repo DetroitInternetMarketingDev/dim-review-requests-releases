@@ -1,11 +1,11 @@
 {
-    "version": "2.5.1",
-    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.1.zip",
-    "sha256": "a5cd3fe508d9da7bc5eac72fe6e69a4c649f4265528d79a36a34ba1136fe8127",
+    "version": "2.5.2",
+    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.2.zip",
+    "sha256": "acd2f2a09040a0833bb3b2fc4545c0d1f31e64eae9223af473b1fbcf4406d3dc",
     "requires": "5.8",
     "tested": "7.1",
     "requires_php": "7.4",
     "released": "2026-12-09",
     "homepage": "https://detroitinternetmarketing.com/",
-    "changelog": "<h4>2.5.1</h4><ul><li>New setting (Settings &gt; Limits): let staff logins use &quot;Send even if they were asked recently&quot;, e.g. while testing. Off by default; admins always have it. Opt-outs are still enforced.</li></ul>"
+    "changelog": "<h4>2.5.2</h4><ul><li>Email: fixed 560px centered layout in webmail that ignores max-width (e.g. Rackspace), still full-width on phones.</li></ul>"
 }
