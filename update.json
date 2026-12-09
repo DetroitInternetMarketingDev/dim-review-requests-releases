@@ -1,11 +1,11 @@
 {
-    "version": "2.5.3",
-    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.3.zip",
-    "sha256": "03f72c02407ae828f6c2d6910e7786a122f715ffa8c3865e066b6acfce78f082",
+    "version": "2.5.4",
+    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.4.zip",
+    "sha256": "ed64e390102c91b1dd9a90b744445aac20e429715cf5e6a24f4d01764a806c37",
     "requires": "5.8",
     "tested": "7.1",
     "requires_php": "7.4",
     "released": "2026-12-09",
     "homepage": "https://detroitinternetmarketing.com/",
-    "changelog": "<h4>2.5.3</h4><ul><li>Settings &gt; Import / export / remove: &quot;Clear activity&quot; removes test sends before go-live (keeps STOP opt-outs).</li></ul>"
+    "changelog": "<h4>2.5.4</h4><ul><li>Send screen: removed the &quot;for testing&quot; label from the resend checkbox for staff logins.</li></ul>"
 }
