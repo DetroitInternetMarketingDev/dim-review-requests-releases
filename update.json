@@ -1,11 +1,11 @@
 {
-    "version": "2.5.2",
-    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.2.zip",
-    "sha256": "acd2f2a09040a0833bb3b2fc4545c0d1f31e64eae9223af473b1fbcf4406d3dc",
+    "version": "2.5.3",
+    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.3.zip",
+    "sha256": "03f72c02407ae828f6c2d6910e7786a122f715ffa8c3865e066b6acfce78f082",
     "requires": "5.8",
     "tested": "7.1",
     "requires_php": "7.4",
     "released": "2026-12-09",
     "homepage": "https://detroitinternetmarketing.com/",
-    "changelog": "<h4>2.5.2</h4><ul><li>Email: fixed 560px centered layout in webmail that ignores max-width (e.g. Rackspace), still full-width on phones.</li></ul>"
+    "changelog": "<h4>2.5.3</h4><ul><li>Settings &gt; Import / export / remove: &quot;Clear activity&quot; removes test sends before go-live (keeps STOP opt-outs).</li></ul>"
 }
