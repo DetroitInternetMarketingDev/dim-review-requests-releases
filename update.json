@@ -1,11 +1,11 @@
 {
-    "version": "2.5.5",
-    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.5.zip",
-    "sha256": "4c9a9e5784b55c7ec01258de9a868240d35ee0f89f8bafa212e99d79840ff4de",
+    "version": "2.5.6",
+    "package": "https://raw.githubusercontent.com/DetroitInternetMarketingDev/dim-review-requests-releases/main/releases/dim-review-requests-2.5.6.zip",
+    "sha256": "564b5b1310738c73991b625b239fb20dcc2287d594dee89f16166ca91eb3961e",
     "requires": "5.8",
     "tested": "7.1",
     "requires_php": "7.4",
-    "released": "2026-12-09",
+    "released": "2026-12-22",
     "homepage": "https://detroitinternetmarketing.com/",
-    "changelog": "<h4>2.5.5</h4><ul><li>Send screen: logo shown twice as large; shorter one-line hint under the form.</li></ul>"
+    "changelog": "<h4>2.5.6</h4><ul><li>Send screen: the location question now reads &quot;Which location do you want them to review?&quot;</li></ul>"
 }
